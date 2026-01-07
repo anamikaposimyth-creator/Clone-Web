@@ -1,0 +1,7 @@
+{
+  "name": "NexGen Digital Solutions",
+  "description": "A high-end, modern business consultancy website featuring AI-powered strategic insights and full-service digital transformation capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
